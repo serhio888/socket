@@ -1,0 +1,9 @@
+{
+  "name": "helloapp",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.20.0"
+  },
+  "type": "module"
+}
